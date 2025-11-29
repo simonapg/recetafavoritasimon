@@ -1,0 +1,142 @@
+/* Estilos simples y limpios */
+:root {
+  --bg: #fffefc;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #ef4444; /* rojo coral para un look distintivo */
+  --accent: #f59e0b;  /* ámbar para detalles */
+  --card: #ffffff;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(920px, 92vw);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+.hero {
+  background: radial-gradient(1200px 500px at 10% -20%, #fff6f3, transparent),
+              radial-gradient(900px 300px at 90% -10%, #fffbe6, transparent);
+  padding: 1.25rem 0 1.75rem;
+}
+.site-header h1 {
+  margin: 0;
+  padding-top: 0.5rem;
+  font-size: 2rem;
+}
+.site-header .subtitle {
+  margin: 0 0 1rem 0;
+  color: var(--muted);
+}
+.badge {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+.brand { display: flex; align-items: center; gap: 0.5rem; }
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 1.25rem 0;
+  font-size: 0.925rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: #fafafa;
+}
+
+.recipe {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem 1.5rem;
+  margin-top: 1.25rem;
+  box-shadow: 0 6px 24px rgba(239, 68, 68, 0.08);
+  outline: 6px solid rgba(239, 68, 68, 0.06);
+}
+.recipe h2 {
+  margin-top: 0;
+  font-size: 1.6rem;
+}
+.recipe .intro { color: var(--muted); }
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 0 1rem;
+  border-bottom: 1px dashed var(--border);
+}
+.meta .meta-item { color: var(--muted); }
+
+section h3 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  border-left: 4px solid var(--primary);
+  padding-left: 0.5rem;
+}
+
+h4 {
+  margin: 0.75rem 0 0.25rem;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+ul, ol { margin-top: 0.25rem; }
+ul li, ol li { margin: 0.35rem 0; }
+
+.tips ul { list-style: square; }
+.serving { margin-top: 0.75rem; color: var(--muted); }
+.units-toggle { margin-top: 0.5rem; }
+.units-toggle button {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.units-toggle button:hover { border-color: var(--primary); }
+
+.checklist label { display: inline-flex; align-items: center; gap: 0.5rem; }
+.checklist label.done { text-decoration: line-through; color: var(--muted); }
+
+.nutrition {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  background: #fffdf8;
+}
+.nutrition .note { color: var(--muted); font-size: 0.9rem; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0f14;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --card: #0f172a;
+    --border: #1f2937;
+  }
+  .site-footer { background: #0b1220; }
+  .hero { background: radial-gradient(1200px 500px at 10% -20%, rgba(239,68,68,0.1), transparent),
+                     radial-gradient(900px 300px at 90% -10%, rgba(245,158,11,0.1), transparent); }
+}
